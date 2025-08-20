@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards Animate</title>
+    <style>
+        body{
+            background: #000;
+        }
+        .cards{
+            max-width: 200px;
+            background: #bc7878;
+            color: aliceblue;
+            padding: 12px 30px;
+           margin: 100px auto 100px auto;
+           position: relative;
+
+        }
+        .cards h1{
+            font-size: 20px;
+        }
+        .cards::before{
+            content: '';
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-top: 2px solid yellow;
+            border-left: 2px solid yellow;
+            transition: 0.5s;     
+        }
+        .cards::after{
+            content: '';
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            bottom:0;
+            right: 0;
+            border-bottom: 2px solid yellow;
+            border-right: 2px solid yellow;
+            transition: 0.5s;     
+        }   
+        .cards:hover::before, .cards:hover::after{
+            width: 100%;
+            height: 100%;
+        }     
+        .cards:hover{
+            transition-delay: 0.5s;
+            color: #000;
+            background: yellow;
+          
+            transition: 0.5s ease-in-out;
+            border-radius: 5px;
+            box-shadow: 0 0 10px yellow,
+            0 0 20px yellow,0 0 40px yellow;
+        }
+        .circle{
+            border-radius: 50%;
+            width: max-content;
+           border-color: #bc7878;
+            padding: 60px;
+            margin: 50px auto 0px auto;
+            position: relative;
+        }
+       
+        
+    </style>
+</head>
+<body>
+    <div class="cards">
+        <h1>PunniyaMoorthy</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, pariatur itaque in quidem delectus consequuntur. Delectus dolorum similique pariatur. Dolor totam quod ipsum nostrum iste sed unde fuga, sint saepe.</p>
+    </div>
+
+    <div class="circle">
+        <p>90%</p>
+    </div>
+</body>
+</html>

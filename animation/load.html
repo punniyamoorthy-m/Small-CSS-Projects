@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .circle{
+            width: 50px;
+            height: 50px;
+            margin: auto;
+            margin-top: 20%;
+            border-radius: 50%;
+            background-color: aquamarine;
+            animation: load 3s ease-in-out 0s infinite;
+        }
+
+        @keyframes load {
+            0%,20%,40%,60%,80%,100%{
+                transform: translateY(-30px);
+                scale: 1.5;
+            }
+            10%{
+                transform: translateY(0px);
+                scale: 1;
+            }
+            30%{
+                transform: translateY(0px);
+            }
+            50%{
+                transform: translateY(0px);
+            }
+            70%{
+                transform: translateY(0px);
+            }
+            90%{
+                transform: translateY(0);
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="circle"></div>
+</body>
+</html>

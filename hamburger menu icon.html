@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hamburger to Cross</title>
+  <style>
+ 
+    #menu-bar{
+        cursor: pointer;
+    }
+    .line {
+      width: 30px;
+      height: 4px;
+      margin-bottom: 3px;
+      background-color: black;
+      border-radius: 2px;
+      transition: all 0.4s ease;
+      transform-origin: center;
+    }
+
+    /* When menu is toggled to cross */
+    #menu-bar.cross .line:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    #menu-bar.cross .line:nth-child(2) {
+      opacity: 0;
+    }
+
+    #menu-bar.cross .line:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+  </style>
+</head>
+<body>
+<div class="menu">
+<div id="menu-bar">
+  <div class="line"></div>
+  <div class="line"></div>
+  <div class="line"></div>
+</div>
+</div>
+<script>
+  const menu = document.getElementById('menu-bar');
+  menu.addEventListener('click', () => {
+    menu.classList.toggle('cross');
+  });
+</script>
+
+</body>
+</html>
